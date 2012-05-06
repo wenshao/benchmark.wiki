@@ -10,4 +10,70 @@
         <td>15</td>
         <td> </td>
     </tr>
+
+    <tr>
+        <td>AtomicLong.increment</td>
+        <td>15</td>
+        <td> </td>
+    </tr>
+
+   <tr>
+        <td>IntVolatile.increment</td>
+        <td>11</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>Int.increment1000</td>
+        <td>72</td>
+        <td>其中value++循环1000次</td>
+    </tr>
+
+    <tr>
+        <td>Long.increment1000</td>
+        <td>59</td>
+        <td>其中value++循环1000次</td>
+    </tr>
+
+    <tr>
+        <td>System.currentTimeMillis</td>
+        <td>53</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>System.nanoTime</td>
+        <td>50</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>ReentrantLock.lock</td>
+        <td>29</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>ReentrantLock.lockFair</td>
+        <td>31</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>Exception.new</td>
+        <td>900</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>Exception.newAndGetStackTrace</td>
+        <td>5155</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>Thread.getStackTrace</td>
+        <td>5155</td>
+        <td> </td>
+    </tr>
 </table>

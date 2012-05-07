@@ -1,7 +1,8 @@
 Java基本操作性能
 
 执行环境：<br/>
-java version "1.6.0_29" <br/>
+java 6 version "1.6.0_29" <br/>
+java 7 version "1.7.0_04-b20" <br/>
 Linux 2.6.32 x86_64 <br/>
 Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
 

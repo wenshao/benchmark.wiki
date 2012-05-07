@@ -73,6 +73,12 @@ Java基本操作性能
     </tr>
 
     <tr>
+        <td>Reflect.getField</td>
+        <td>22</td>
+        <td> </td>
+    </tr>
+
+    <tr>
         <td>Exception.new</td>
         <td>900</td>
         <td> new Exception() </td>

@@ -30,7 +30,7 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
 
    <tr>
         <td>IntVolatile.increment</td>
-        <td>11</td>
+        <td>22</td>
         <td>22</td>
         <td> volatile int </td>
     </tr>

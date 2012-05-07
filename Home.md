@@ -103,11 +103,16 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
     </tr>
 
     <tr>
-        <td>Exception.throw-catch</td>
+        <td>Exception.new-throw-catch</td>
         <td>1259</td>
         <td> new Exception(), throw, catch </td>
     </tr>
 
+    <tr>
+        <td>Exception.throw-catch</td>
+        <td>10</td>
+        <td>throw, catch </td>
+    </tr>
 </table>
 
 测试代码：https://github.com/wenshao/benchmark/blob/master/src/main/java/com/alibaba/study/benchmark/BenchmarkExecutor.java

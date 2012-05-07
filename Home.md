@@ -75,19 +75,19 @@ Java基本操作性能
     <tr>
         <td>Exception.new</td>
         <td>900</td>
-        <td> </td>
+        <td> new Exception() </td>
     </tr>
 
     <tr>
         <td>Exception.newAndGetStackTrace</td>
         <td>5155</td>
-        <td> </td>
+        <td> new Exception().getStackTrace() </td>
     </tr>
 
     <tr>
         <td>Thread.getStackTrace</td>
         <td>5155</td>
-        <td> </td>
+        <td> Thread.currentThread().getStackTrace() </td>
     </tr>
 </table>
 

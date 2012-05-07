@@ -87,13 +87,13 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
     <tr>
         <td>Reflect.invoke</td>
         <td>11</td>
-        <td> </td>
+        <td> 缓存了Method对象 </td>
     </tr>
 
     <tr>
         <td>Reflect.getField</td>
         <td>20</td>
-        <td> </td>
+        <td> 缓存了Field对象 </td>
     </tr>
 
     <tr>

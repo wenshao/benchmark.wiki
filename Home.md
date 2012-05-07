@@ -51,13 +51,13 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
     <tr>
         <td>System.currentTimeMillis</td>
         <td>54</td>
-        <td>linux 2.6.32之前的版本会慢10倍，大约550ns</td>
+        <td>linux 2.6.32之前的版本会慢10倍，大约534ns</td>
     </tr>
 
     <tr>
         <td>System.nanoTime</td>
         <td>54</td>
-        <td>linux 2.6.32之前的版本会慢12倍，大约640ns</td>
+        <td>linux 2.6.32之前的版本会慢12倍，大约658ns</td>
     </tr>
 
     <tr>

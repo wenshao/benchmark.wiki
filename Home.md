@@ -54,8 +54,20 @@
     </tr>
 
     <tr>
-        <td>ReentrantLock.lockFair</td>
-        <td>31</td>
+        <td>Reflect.newInstance</td>
+        <td>14</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>Reflect.invoke</td>
+        <td>7</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>Exception.new</td>
+        <td>900</td>
         <td> </td>
     </tr>
 

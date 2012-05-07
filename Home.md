@@ -121,7 +121,7 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
     </tr>
 
     <tr>
-        <td>Exception.new-throw-catch (not fillInStackTrace) </td>
+        <td>Exception.new-throw-catch (none fillInStackTrace) </td>
         <td>23</td>
         <td> new Exception(), throw, catch，重载了fillStackTrace方法 </td>
     </tr>

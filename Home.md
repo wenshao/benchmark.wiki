@@ -89,6 +89,13 @@ Java基本操作性能
         <td>5155</td>
         <td> Thread.currentThread().getStackTrace() </td>
     </tr>
+
+    <tr>
+        <td>Exception.throw-catch</td>
+        <td>992</td>
+        <td> new Exception(), throw, catch </td>
+    </tr>
+
 </table>
 
 测试代码：https://github.com/wenshao/benchmark/blob/master/src/main/java/com/alibaba/study/benchmark/BenchmarkExecutor.java

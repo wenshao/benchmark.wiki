@@ -1,4 +1,9 @@
 Java基本操作性能
+
+执行环境：
+java version "1.6.0_29"
+Linux 2.6.32 x86_64
+
 <table>
     <tr>
         <td>操作</td>
@@ -8,13 +13,13 @@ Java基本操作性能
 
     <tr>
         <td>AtomicInteger.increment</td>
-        <td>15</td>
+        <td>17</td>
         <td> </td>
     </tr>
 
     <tr>
         <td>AtomicLong.increment</td>
-        <td>15</td>
+        <td>17</td>
         <td> </td>
     </tr>
 
@@ -26,79 +31,79 @@ Java基本操作性能
 
     <tr>
         <td>Int.increment1000</td>
-        <td>72</td>
+        <td>85</td>
         <td>其中value++循环1000次</td>
     </tr>
 
     <tr>
         <td>Long.increment1000</td>
-        <td>59</td>
+        <td>63</td>
         <td>其中value++循环1000次</td>
     </tr>
 
     <tr>
         <td>HashMap.get()</td>
-        <td>14</td>
+        <td>25</td>
         <td>Key类型为String, size 1000</td>
     </tr>
 
     <tr>
         <td>System.currentTimeMillis</td>
-        <td>53</td>
+        <td>54</td>
         <td>linux 2.6.32之前的版本会慢10倍，大约550ns</td>
     </tr>
 
     <tr>
         <td>System.nanoTime</td>
-        <td>50</td>
+        <td>54</td>
         <td>linux 2.6.32之前的版本会慢12倍，大约640ns</td>
     </tr>
 
     <tr>
         <td>ReentrantLock.lock</td>
-        <td>29</td>
+        <td>45</td>
         <td> </td>
     </tr>
 
     <tr>
         <td>Reflect.newInstance</td>
-        <td>14</td>
+        <td>18</td>
         <td> </td>
     </tr>
 
     <tr>
         <td>Reflect.invoke</td>
-        <td>7</td>
+        <td>11</td>
         <td> </td>
     </tr>
 
     <tr>
         <td>Reflect.getField</td>
-        <td>22</td>
+        <td>20</td>
         <td> </td>
     </tr>
 
     <tr>
         <td>Exception.new</td>
-        <td>900</td>
+        <td>1201</td>
         <td> new Exception() </td>
     </tr>
 
     <tr>
         <td>Exception.newAndGetStackTrace</td>
-        <td>5155</td>
+        <td>7050</td>
         <td> new Exception().getStackTrace() </td>
     </tr>
 
     <tr>
         <td>Thread.getStackTrace</td>
-        <td>5155</td>
+        <td>7848</td>
         <td> Thread.currentThread().getStackTrace() </td>
     </tr>
 
     <tr>
         <td>Exception.throw-catch</td>
-        <td>992</td>
+        <td>1259</td>
         <td> new Exception(), throw, catch </td>
     </tr>
 

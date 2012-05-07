@@ -38,13 +38,13 @@
     <tr>
         <td>System.currentTimeMillis</td>
         <td>53</td>
-        <td> </td>
+        <td>linux 2.6.32之前的版本会慢10倍，大约500ns</td>
     </tr>
 
     <tr>
         <td>System.nanoTime</td>
         <td>50</td>
-        <td> </td>
+        <td>linux 2.6.32之前的版本会慢12倍，大约600ns</td>
     </tr>
 
     <tr>

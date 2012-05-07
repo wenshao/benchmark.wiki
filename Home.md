@@ -37,6 +37,12 @@ Java基本操作性能
     </tr>
 
     <tr>
+        <td>HashMap.get()</td>
+        <td>14</td>
+        <td>Key类型为String, size 1000</td>
+    </tr>
+
+    <tr>
         <td>System.currentTimeMillis</td>
         <td>53</td>
         <td>linux 2.6.32之前的版本会慢10倍，大约500ns</td>

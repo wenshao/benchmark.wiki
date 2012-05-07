@@ -33,13 +33,13 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
     <tr>
         <td>Int.increment1000</td>
         <td>85</td>
-        <td>其中value++循环1000次</td>
+        <td>其中value++循环1000次，平均每次0.085 nano</td>
     </tr>
 
     <tr>
         <td>Long.increment1000</td>
         <td>63</td>
-        <td>其中value++循环1000次</td>
+        <td>其中value++循环1000次，平均0.063 nano</td>
     </tr>
 
     <tr>

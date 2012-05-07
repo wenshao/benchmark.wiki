@@ -72,12 +72,6 @@
     </tr>
 
     <tr>
-        <td>Exception.new</td>
-        <td>900</td>
-        <td> </td>
-    </tr>
-
-    <tr>
         <td>Exception.newAndGetStackTrace</td>
         <td>5155</td>
         <td> </td>

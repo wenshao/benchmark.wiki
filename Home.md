@@ -61,8 +61,20 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
     </tr>
 
     <tr>
-        <td>ReentrantLock.lock</td>
+        <td>ReentrantLock.lockFair</td>
         <td>45</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>ReentrantLock.lock</td>
+        <td>47</td>
+        <td> </td>
+    </tr>
+
+    <tr>
+        <td>synchronized</td>
+        <td>43</td>
         <td> </td>
     </tr>
 

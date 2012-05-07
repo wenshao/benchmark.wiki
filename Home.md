@@ -35,6 +35,13 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
         <td> volatile int </td>
     </tr>
 
+   <tr>
+        <td>LongVolatile.increment</td>
+        <td>18</td>
+        <td>18</td>
+        <td> volatile int </td>
+    </tr>
+
     <tr>
         <td>Int.increment1000</td>
         <td>85</td>

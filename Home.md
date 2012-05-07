@@ -111,7 +111,7 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
     <tr>
         <td>Exception.throw-catch</td>
         <td>10</td>
-        <td>throw, catch </td>
+        <td>throw, catch，抛出的是同一个Exception</td>
     </tr>
 </table>
 

@@ -45,13 +45,13 @@ Java基本操作性能
     <tr>
         <td>System.currentTimeMillis</td>
         <td>53</td>
-        <td>linux 2.6.32之前的版本会慢10倍，大约500ns</td>
+        <td>linux 2.6.32之前的版本会慢10倍，大约550ns</td>
     </tr>
 
     <tr>
         <td>System.nanoTime</td>
         <td>50</td>
-        <td>linux 2.6.32之前的版本会慢12倍，大约600ns</td>
+        <td>linux 2.6.32之前的版本会慢12倍，大约640ns</td>
     </tr>
 
     <tr>

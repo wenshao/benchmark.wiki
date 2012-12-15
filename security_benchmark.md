@@ -13,7 +13,7 @@
 <tr><td>AES</td><td>192</td><td>1024</td><td>14,772</td><td>15,965</td></tr>
 <tr><td>AES</td><td>256</td><td>1024</td><td>16,672</td><td>17,859</td></tr>
 <tr><td>DES</td><td>56</td><td>1024</td><td>37,891</td><td>39,260</td></tr>
-<tr><td>DESede</td><td>168</td><td>1024</td><td>113,259</td><td></td></tr>
+<tr><td>DESede</td><td>168</td><td>1024</td><td>113,259</td><td>114,719</td></tr>
 </table>
 
 ## 分析结论

@@ -22,7 +22,7 @@
 <tr><td>Algorithm</td><td>KeySize</td><td>DataLength</td><td>Encrypt(millis)</td><td>Decrypt(millis)</td></tr>
 <tr><td>RSA</td><td>512</td><td>32</td><td>38,372</td><td>308,731</td></tr>
 <tr><td>RSA</td><td>768</td><td>32</td><td>61,475</td><td>816,705</td></tr>
-<tr><td>RSA</td><td>1024</td><td>32</td><td>102,841</td><td>1668,865</td></tr>
+<tr><td>RSA</td><td>1024</td><td>32</td><td>102,841</td><td>1,668,865</td></tr>
 <tr><td>RSA</td><td>2048</td><td>32</td><td></td><td></td></tr>
 </table>
 

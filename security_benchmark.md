@@ -8,7 +8,13 @@
 
 # 对称加密算法
 <table>
-<tr><td>Algorithm</td><td>KeySize</td><td>DataLength</td><td>Encrypt(millis)</td><td>Decrypt(millis)</td></tr>
+<tr>
+<td>Algorithm</td>
+<td>KeySize</td>
+<td>DataLength</td>
+<td>Encrypt(millis)</td>
+<td>Decrypt(millis)</td>
+</tr>
 <tr><td>AES</td><td>128</td><td>1024</td><td>12,841</td><td>14,388</td></tr>
 <tr><td>AES</td><td>192</td><td>1024</td><td>14,772</td><td>15,965</td></tr>
 <tr><td>AES</td><td>256</td><td>1024</td><td>16,672</td><td>17,859</td></tr>
@@ -23,14 +29,21 @@
 
 # 非对称加密算法
 <table>
-<tr><td>Algorithm</td><td>KeySize</td><td>DataLength</td><td>Encrypt(millis)</td><td>Decrypt(millis)</td></tr>
-<tr><td>RSA</td><td>512</td><td>32</td><td>38,372</td><td>308,731</td></tr>
-<tr><td>RSA</td><td>768</td><td>32</td><td>61,475</td><td>816,705</td></tr>
-<tr><td>RSA</td><td>1024</td><td>32</td><td>102,841</td><td>1,668,865</td></tr>
-<tr><td>RSA</td><td>2048</td><td>32</td><td>323,458</td><td>9,973,702</td></tr>
-<tr><td>RSA</td><td>3072</td><td>32</td><td>679,590</td><td></td></tr>
-<tr><td>RSA</td><td>4096</td><td>32</td><td>1,167,000</td><td></td></tr>
-<tr><td>RSA</td><td>6144</td><td>32</td><td>2,486,000</td><td></td></tr>
+<tr>
+<td>Algorithm</td>
+<td>KeySize</td>
+<td>DataLength</td>
+<td>Encrypt(millis)</td>
+<td>Decrypt(millis)</td>
+<td>KeyGen</td>
+</tr>
+<tr><td>RSA</td><td>512</td><td>32</td><td>38,372</td><td>308,731</td><td>13,597,000</td></tr>
+<tr><td>RSA</td><td>768</td><td>32</td><td>61,475</td><td>816,705</td><td>36,877</td></tr>
+<tr><td>RSA</td><td>1024</td><td>32</td><td>102,841</td><td>1,668,865</td><td></td></tr>
+<tr><td>RSA</td><td>2048</td><td>32</td><td>323,458</td><td>9,973,702</td><td></td></tr>
+<tr><td>RSA</td><td>3072</td><td>32</td><td>679,590</td><td></td><td></td></tr>
+<tr><td>RSA</td><td>4096</td><td>32</td><td>1,167,000</td><td></td><td></td></tr>
+<tr><td>RSA</td><td>6144</td><td>32</td><td>2,486,000</td><td></td><td></td></tr>
 </table>
 ## 测试分析
 1. RSA支持的密钥长度范围很广(512~65536)，加解密的性能随着密钥长度的变长迅速下降。

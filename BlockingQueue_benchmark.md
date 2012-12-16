@@ -1,3 +1,4 @@
+在Java 7中提供了三种可以容量大于0的BlockingQueue，LinkedTransferQueue/LinkedBlockingQueue/ArrayBlockingQueue。其中LinkedTransferQueue是Java 7才新加入的，使用了一种新的算法，把控制流和数据流合二为一，据说性能较好。由于Java中存在伪共享问题，通过Padding的方式避免伪造共享。测试中的jsr166y.LinkedTransferQueue就是经过Padding处理后的LinkedTransferQueue。
 
 ## Java 1.7.0_10
 <table>

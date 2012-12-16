@@ -2,6 +2,9 @@
 
 由于Java中存在伪共享问题，通过Padding的方式避免伪造共享。测试中的jsr166y.LinkedTransferQueue就是经过Padding处理后的LinkedTransferQueue。
 
+# 测试代码
+https://github.com/wenshao/benchmark/blob/master/src/main/java/com/alibaba/study/benchmark/concurrent/BlockingQueueTest.java
+
 # Environment
 <table>
 <tr><td>OS </td><td>linux 3.5.0-19-generic X86_64</td></tr>

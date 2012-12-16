@@ -40,7 +40,7 @@
 <tr><td>RSA</td><td>512</td><td>32</td><td>38,372</td><td>308,731</td><td>13,597,000</td></tr>
 <tr><td>RSA</td><td>768</td><td>32</td><td>61,475</td><td>816,705</td><td>36,877,000</td></tr>
 <tr><td>RSA</td><td>1024</td><td>32</td><td>102,841</td><td>1,668,865</td><td>70,976,000</td></tr>
-<tr><td>RSA</td><td>2048</td><td>32</td><td>323,458</td><td>9,973,702</td><td></td></tr>
+<tr><td>RSA</td><td>2048</td><td>32</td><td>323,458</td><td>9,973,702</td><td>619,253,000</td></tr>
 <tr><td>RSA</td><td>3072</td><td>32</td><td>679,590</td><td></td><td></td></tr>
 <tr><td>RSA</td><td>4096</td><td>32</td><td>1,167,000</td><td></td><td></td></tr>
 <tr><td>RSA</td><td>6144</td><td>32</td><td>2,486,000</td><td></td><td></td></tr>

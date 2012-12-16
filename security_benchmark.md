@@ -28,6 +28,7 @@
 <tr><td>RSA</td><td>2048</td><td>32</td><td>323,458</td><td>9,973,702</td></tr>
 <tr><td>RSA</td><td>3072</td><td>32</td><td>679,590</td><td></td></tr>
 <tr><td>RSA</td><td>4096</td><td>32</td><td>1,167,000</td><td></td></tr>
+<tr><td>RSA</td><td>4096</td><td>32</td><td>2,486,000</td><td></td></tr>
 </table>
 
 

@@ -12,6 +12,6 @@
 <td>java.util.concurrent.LinkedBlockingQueue</td><td>44,834</td><td>50,232</td><td>43,774</td><td>41,650</td><td>41,211</td>
 </tr>
 <tr>
-<td>java.util.concurrent.ArrayBlockingQueue</td><td>46,746</td><td>41,999</td><td></td><td></td><td></td>
+<td>java.util.concurrent.ArrayBlockingQueue</td><td>46,746</td><td>41,999</td><td>52,209</td><td></td><td></td>
 </tr>
 <table>

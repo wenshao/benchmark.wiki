@@ -54,6 +54,7 @@
 # 摘要算法
 <table>
 <tr><td>Algorithm</td><td>DataLength</td><td>timespan(millis)</td></tr>
+<tr><td>MD2</td><td>4096</td><td>70,8618</td></tr>
 <tr><td>MD5</td><td>1024</td><td>4,747</td></tr>
 <tr><td>MD5</td><td>4096</td><td>17,904</td></tr>
 <tr><td>SHA-1</td><td>1024</td><td>8,059</td></tr>

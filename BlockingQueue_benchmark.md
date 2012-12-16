@@ -2,7 +2,14 @@
 
 由于Java中存在伪共享问题，通过Padding的方式避免伪造共享。测试中的jsr166y.LinkedTransferQueue就是经过Padding处理后的LinkedTransferQueue。
 
-## Java 1.7.0_10
+# Environment
+<table>
+<tr><td>OS </td><td>linux 3.5.0-19-generic X86_64</td></tr>
+<tr><td>CPU</td><td>2 * CPU XEON E5-2450 (16 cores 32 threas)</td></tr>
+<tr><td>JDK </td><td>Java 1.7.0_10</td></tr>
+</table>
+
+# 测试数据
 <table>
 <tr>
 <td></td><td>1 : 1</td><td>1:2</td><td>1:4</td><td>1:8</td><td>1:16</td>

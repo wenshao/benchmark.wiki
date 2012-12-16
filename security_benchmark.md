@@ -74,5 +74,5 @@
 # 签名算法
 <table>
 <tr><td>算法</td><td>KeySize</td><td>DataLength</td><td>签名</td><td>验签</td></tr>
-<tr><td>MD5withRSA</td><td>512</td><td>4k</td><td>307,544</td><td></td></tr>
+<tr><td>MD5withRSA</td><td>512</td><td>4k</td><td>307,544</td><td>24,156</td></tr>
 </table>

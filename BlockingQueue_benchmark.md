@@ -9,7 +9,7 @@
 <td>jsr166y.LinkedTransferQueue</td><td>30,618</td><td>69,513</td><td>123,868</td><td>178,113</td><td>191,892</td>
 </tr>
 <tr>
-<td>java.util.concurrent.LinkedBlockingQueue</td><td></td><td></td><td></td><td></td><td></td>
+<td>java.util.concurrent.LinkedBlockingQueue</td><td>44,834</td><td>50,232</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>java.util.concurrent.ArrayBlockingQueue</td><td></td><td></td><td></td><td></td><td></td>

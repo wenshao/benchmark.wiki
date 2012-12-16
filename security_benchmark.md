@@ -78,3 +78,5 @@
 <tr><td>SHA1withRSA</td><td>512</td><td>1k</td><td>318,350</td><td>25,266</td></tr>
 <tr><td>SHA1withECDSA</td><td>112</td><td>1k</td><td>506,480</td><td>890,410</td></tr>
 </table>
+### 测试结果分析
+1. DSA算法验签的性能较差

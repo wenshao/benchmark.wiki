@@ -1,3 +1,5 @@
+
+## Java 1.7.0_10
 <table>
 <tr>
 <td></td><td>1 : 1</td><td>1:2</td><td>1:4</td><td>1:8</td><td>1:16</td>
@@ -15,3 +17,7 @@
 <td>java.util.concurrent.ArrayBlockingQueue</td><td>46,746</td><td>41,999</td><td>52,209</td><td>96,778</td><td>208,330</td>
 </tr>
 <table>
+### 分析
+1. 做过Padding处理的LinkedTransferQueue比java7自带的LinkedTranferQueue性能要好。
+2. 无论哪个版本的LinkedTransferQueue，在激烈竞争下，性能都不好。
+3. 并发性能最好的是LinkedBlockingQueue

@@ -10,6 +10,7 @@
 </table>
 
 # 测试数据
+以下的测试数据，flow表示单线程put/take成对处理，无并发。其他的是生产者线程数量:消费者线程数量，比如说1:2就是一个producer线程2个consumer线程。
 <table>
 <tr>
 <td></td><td>flow</td><td>1 : 1</td><td>1:2</td><td>1:4</td><td>1:8</td><td>1:16</td>
@@ -31,3 +32,5 @@
 1. 做过Padding处理的LinkedTransferQueue比java7自带的LinkedTranferQueue性能要好。
 2. 无论哪个版本的LinkedTransferQueue，在激烈竞争下，性能都不好。
 3. 并发性能最好的是LinkedBlockingQueue
+4. 无竞争时(flow)，ArrayBlockingQueue性能最好。
+5. LinkedTransferQueue在各种并发场景中性能都不占优。有人说在intel i5 CPU上测试得到LinkedTransferQueue性能占优。

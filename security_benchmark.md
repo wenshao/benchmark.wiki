@@ -6,6 +6,9 @@
 <tr><td>CPU</td><td>2 * CPU XEON E5-2450 (16 cores 32 threas)</td></tr>
 </table>
 
+# 测试代码
+[https://github.com/wenshao/benchmark/blob/master/src/main/java/com/alibaba/study/benchmark/BenchmarkExecutor.java](https://github.com/wenshao/benchmark/blob/master/src/main/java/com/alibaba/study/benchmark/BenchmarkExecutor.java)
+
 # 对称加密算法
 <table>
 <tr>

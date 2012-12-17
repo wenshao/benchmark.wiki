@@ -3,6 +3,7 @@
 由于Java中存在伪共享问题，通过Padding的方式避免伪造共享。测试中的jsr166y.LinkedTransferQueue就是经过Padding处理后的LinkedTransferQueue。
 
 # 测试代码
+这个测试场景，是生产消费10,000,000个对象的总耗时。
 https://github.com/wenshao/benchmark/blob/master/src/main/java/com/alibaba/study/benchmark/concurrent/BlockingQueueTest.java
 
 # Environment

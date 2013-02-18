@@ -2,4 +2,4 @@
 
 ## 1 并发性能
 ###  1.1 ReentrantLock的性能
-ReentrantLock有两种模式，fair和unfair，两种模式在非竞争下，性能基本相同。越激烈的竞争，性能相差也就越大，可能是数倍到数十倍。
+ReentrantLock有两种模式，fair和unfair，两种模式在非竞争下，性能基本相同。越激烈的竞争，性能相差也就越大，可能是数倍到数十倍。unfair模式下，使用tryLock(long, TimeUnit)方法回导致饥饿，在Druid中出现过。

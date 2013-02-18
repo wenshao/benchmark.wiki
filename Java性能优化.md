@@ -4,5 +4,5 @@
 
 ## 2 并发API性能
 ###  2.1 ReentrantLock的性能
-ReentrantLock有两种模式，fair和unfair，两种模式在非竞争下，性能基本相同。越激烈的竞争，性能相差也就越大，可能是数倍到数十倍。unfair模式下，使用tryLock(long, TimeUnit)方法回导致饥饿，在Druid中出现过。
+ReentrantLock有两种模式，fair和unfair，两种模式在非竞争下，性能基本相同。越激烈的竞争，性能相差也就越大，可能是数倍到数十倍。unfair模式下，使用tryLock(long, TimeUnit)方法回导致饥饿，在Druid中出现过。非竞争状态下，lock的开销大约30～40ns，主要的开销在于两次compareAndSet中。
 

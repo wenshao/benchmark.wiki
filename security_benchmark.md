@@ -83,3 +83,12 @@
 </table>
 ### 测试结果分析
 1. DSA算法验签的性能较差
+
+# 随机数生成算法
+<table>
+<tr><td>算法</td><td>耗时</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+</table>

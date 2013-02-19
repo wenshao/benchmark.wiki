@@ -89,6 +89,10 @@
 <tr><td>算法</td><td>执行百万次耗时毫秒</td></tr>
 <tr><td>UUID.randomUUID()</td><td>2,934</td></tr>
 <tr><td>secureRandom.nextBytes(new byte[16])</td><td>2,936</td></tr>
-<tr><td>random.nextBytes(new byte[16])</td><td></td>76</tr>
-<tr><td>threadLocalRandom.nextBytes(new byte[16])</td>42<td></td></tr>
+<tr><td>random.nextBytes(new byte[16])</td><td>76</td></tr>
+<tr><td>threadLocalRandom.nextBytes(new byte[16])</td><td>42</td></tr>
 </table>
+### 测试结果分析
+1. UUID.randomUUID是通过SecureRandom来实现，性能和SecureRandom.nextBytes性能基本一样。
+2. Random.nextBytes的性能大约76us一次
+3. JDK 7新增加的ThreadLocalRandom，性能大约42us一次

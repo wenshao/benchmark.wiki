@@ -87,8 +87,8 @@
 # 随机数生成算法
 <table>
 <tr><td>算法</td><td>执行百万次耗时</td></tr>
-<tr><td>UUID.randomUUID()</td><td>29,204</td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>UUID.randomUUID()</td><td>2,934</td></tr>
+<tr><td>secureRandom.nextBytes(new byte[16])</td><td>2,936</td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>

@@ -29,14 +29,14 @@ Intel(R) Xeon(R) CPU           E5420  @ 2.50GHz <br/>
     </tr>
 
    <tr>
-        <td>IntVolatile.increment</td>
+        <td>volatile int ++</td>
         <td>15</td>
         <td>15</td>
         <td> volatile int </td>
     </tr>
 
    <tr>
-        <td>LongVolatile.increment</td>
+        <td>volatile long ++</td>
         <td>15</td>
         <td>15</td>
         <td> volatile long </td>

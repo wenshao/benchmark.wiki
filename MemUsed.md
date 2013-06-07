@@ -47,4 +47,8 @@
 <tr><td>new char[1]</td><td>24</td></tr>
 <tr><td>new char[4]</td><td>24</td></tr>
 <tr><td>new char[5]</td><td>32</td></tr>
+<tr><td>new Object[0]</td><td>16</td></tr>
+<tr><td>new Object[1]</td><td>24</td></tr>
+<tr><td>new Object[2]</td><td>24</td></tr>
+<tr><td>new Object[3]</td><td>32</td></tr>
 </table>

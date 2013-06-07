@@ -22,14 +22,18 @@
 <tr><td>new Properties()</td><td>112</td></tr>
 <tr><td>new LinkedHashMap()</td><td>120</td></tr>
 <tr><td>new WeakHashMap()</td><td>144</td></tr>
+<tr><td>new ConcurrentSkipListMap()</td><td>184</td></tr>
 <tr><td>new ConcurrentHashMap()</td><td>1664</td></tr>
 <tr><td>new TreeSet()</td><td>64</td></tr>
 <tr><td>new HashSet()</td><td>160</td></tr>
 <tr><td>new LinkedHashSet()</td><td>208</td></tr>
 <tr><td>new ArrayList()</td><td>40</td></tr>
+<tr><td>new CopyOnWriteArrayList()</td><td>88</td></tr>
+<tr><td>new CopyOnWriteArraySet()</td><td>104</td></tr>
 <tr><td>new Vector()</td><td>48</td></tr>
 <tr><td>new LinkedList()</td><td>48</td></tr>
 <tr><td>new Stack()</td><td>88</td></tr>
 <tr><td>new PriorityQueue()</td><td>96</td></tr>
+<tr><td>new ConcurrentLinkedQueue()</td><td>48</td></tr>
 
 </table>

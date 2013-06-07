@@ -7,6 +7,7 @@
 <tr><td>new Float(0)</td><td>16</td></tr>
 <tr><td>new Double(0)</td><td>24</td></tr>
 <tr><td>new BigDecimal(0)</td><td>40</td></tr>
+<tr><td>new Date(0)</td><td>24</td></tr>
 </table>
 
 # 容器

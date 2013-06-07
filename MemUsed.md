@@ -2,6 +2,10 @@
 <table>
 <tr><td>对象</td><td>大小</td></tr>
 <tr><td>new Object()</td><td>16</td></tr>
+<tr><td>new String("")</td><td>48</td></tr>
+<tr><td>new String("1")</td><td>56</td></tr>
+<tr><td>new String("1234")</td><td>56</td></tr>t
+<tr><td>new String("12345")</td><td>64</td></tr>
 <tr><td>new Integer(0)</td><td>16</td></tr>
 <tr><td>new Long(0)</td><td>24</td></tr>
 <tr><td>new Float(0)</td><td>16</td></tr>

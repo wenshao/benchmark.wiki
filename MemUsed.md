@@ -43,4 +43,8 @@
 <tr><td>new byte[0]</td><td>16</td></tr>
 <tr><td>new byte[1]</td><td>24</td></tr>
 <tr><td>new byte[8]</td><td>24</td></tr>
+<tr><td>new char[0]</td><td>16</td></tr>
+<tr><td>new char[1]</td><td>24</td></tr>
+<tr><td>new char[4]</td><td>24</td></tr>
+<tr><td>new char[5]</td><td>32</td></tr>
 </table>

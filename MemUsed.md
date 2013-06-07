@@ -16,6 +16,9 @@
 <tr><td>new java.sql.Timestamp()</td><td>32</td></tr>
 <tr><td>UUID</td><td>64</td></tr>
 <tr><td>GregorianCalendar</td><td>448</td></tr>
+<tr><td>new AtomicBoolean()</td><td>16</td></tr>
+<tr><td>new AtomicInteger()</td><td>16</td></tr>
+<tr><td>new AtomicLong()</td><td>24</td></tr>
 </table>
 
 # 容器

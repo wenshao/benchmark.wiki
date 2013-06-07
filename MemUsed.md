@@ -35,5 +35,12 @@
 <tr><td>new Stack()</td><td>88</td></tr>
 <tr><td>new PriorityQueue()</td><td>96</td></tr>
 <tr><td>new ConcurrentLinkedQueue()</td><td>48</td></tr>
+</table>
 
+# 数组
+<table>
+<tr><td>对象</td><td>大小</td></tr>
+<tr><td>new byte[0]</td><td>16</td></tr>
+<tr><td>new byte[1]</td><td>24</td></tr>
+<tr><td>new byte[8]</td><td>24</td></tr>
 </table>

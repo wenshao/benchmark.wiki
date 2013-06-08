@@ -9,24 +9,24 @@ jvm参数
 
 # 基本类型
 <table>
-<tr><td>对象</td><td>大小</td></tr>
-<tr><td>new Object()</td><td>16</td></tr>
-<tr><td>new String("")</td><td>48</td></tr>
-<tr><td>new String(new char[] {'1'})</td><td>56</td></tr>
-<tr><td>new String(new char[] {'1','2','3','4'})</td><td>56</td></tr>t
-<tr><td>new String(new char[] {'1','2','3','4','5'})</td><td>64</td></tr>
-<tr><td>new Integer(0)</td><td>16</td></tr>
-<tr><td>new Long(0)</td><td>24</td></tr>
-<tr><td>new Float(0)</td><td>16</td></tr>
-<tr><td>new Double(0)</td><td>24</td></tr>
-<tr><td>new BigDecimal(0)</td><td>40</td></tr>
-<tr><td>new Date()</td><td>24</td></tr>
-<tr><td>new java.sql.Timestamp()</td><td>32</td></tr>
-<tr><td>UUID</td><td>64</td></tr>
-<tr><td>GregorianCalendar</td><td>448</td></tr>
-<tr><td>new AtomicBoolean()</td><td>16</td></tr>
-<tr><td>new AtomicInteger()</td><td>16</td></tr>
-<tr><td>new AtomicLong()</td><td>24</td></tr>
+<tr><td>对象</td><td>32位大小</td><td>64位大小</td></tr>
+<tr><td>new Object()</td><td>16</td><td></td></tr>
+<tr><td>new String("")</td><td>48</td><td></td></tr>
+<tr><td>new String(new char[] {'1'})</td><td>56</td><td></td></tr>
+<tr><td>new String(new char[] {'1','2','3','4'})</td><td>56</td><td></td></tr>
+<tr><td>new String(new char[] {'1','2','3','4','5'})</td><td>64</td><td></td></tr>
+<tr><td>new Integer(0)</td><td>16</td><td></td></tr>
+<tr><td>new Long(0)</td><td>24</td><td></td></tr>
+<tr><td>new Float(0)</td><td>16</td><td></td></tr>
+<tr><td>new Double(0)</td><td>24</td><td></td></tr>
+<tr><td>new BigDecimal(0)</td><td>40</td><td></td></tr>
+<tr><td>new Date()</td><td>24</td><td></td></tr>
+<tr><td>new java.sql.Timestamp()</td><td>32</td><td></td></tr>
+<tr><td>UUID</td><td>64</td><td></td></tr>
+<tr><td>GregorianCalendar</td><td>448</td><td></td></tr>
+<tr><td>new AtomicBoolean()</td><td>16</td><td></td></tr>
+<tr><td>new AtomicInteger()</td><td>16</td><td></td></tr>
+<tr><td>new AtomicLong()</td><td>24</td><td></td></tr>
 </table>
 
 # 容器

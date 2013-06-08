@@ -1,7 +1,7 @@
 这里介绍java常用对象的内存占用大小。32位和64位以及不同的jvm参数可能会导致对象大小不同。<br/>
 java版本
 
-      Open JDK 64-bit "1.6.0_32"
+      Open JDK 64-bit
 
 jvm参数
 

@@ -1,5 +1,4 @@
 
 api                       |      jdk_8
 --------------------------|----------------
-sun.management.ThreadImpl | 140
-                          |
+sun.management.ThreadImpl | 125

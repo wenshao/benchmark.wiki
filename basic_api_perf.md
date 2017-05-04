@@ -1,4 +1,4 @@
 
-api                       |      jdk_8
---------------------------|----------------
-sun.management.ThreadImpl | 125
+api                                                     |      jdk_8
+--------------------------------------------------------|----------------
+sun.management.ThreadImpl.getThreadAllocatedBytes(long) | 125
